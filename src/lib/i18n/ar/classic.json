@@ -1,0 +1,44 @@
+{
+	"thread": {
+		"page_of": "الصفحة {page} من {count}",
+		"pages": "الصفحات",
+		"next_page": "الصفحة التالية",
+		"prev_page": "الصفحة السابقة",
+		"question": "سؤال",
+		"accepted_by": "الإجابة المقبولة · اختارها {name}",
+		"solved_bar": "قُبلت إجابة {name}، المشاركة #{n}.",
+		"jump_to_answer": "انتقل إلى الإجابة",
+		"joined": "انضمّ",
+		"posts": "المشاركات",
+		"quick_reply": "رد سريع",
+		"full_editor": "المحرر الكامل",
+		"post_n": "المشاركة {n}"
+	},
+	"lists": {
+		"col_forum": "المنتدى",
+		"col_threads": "المواضيع",
+		"col_last_post": "آخر مشاركة",
+		"read_only": "للقراءة فقط",
+		"replies_only": "للردود فقط",
+		"subforums": "المنتديات الفرعية",
+		"legend_new": "مشاركات جديدة",
+		"legend_none": "لا جديد",
+		"legend_read_only": "للقراءة فقط",
+		"legend_replies_only": "للردود فقط",
+		"forum_numbers": "أرقام المنتدى",
+		"section_collapse": "طيّ {name}",
+		"section_expand": "فتح {name}",
+		"forums_count": "{count, plural, one {منتدى واحد} two {منتديان} few {{n} منتديات} many {{n} منتدًى} other {{n} منتدى}}",
+		"threads_total": "{count, plural, one {موضوع واحد} two {موضوعان} few {{n} مواضيع} many {{n} موضوعًا} other {{n} موضوع}}",
+		"replies_total": "{count, plural, one {رد واحد} two {ردان} few {{n} ردود} many {{n} ردًا} other {{n} رد}}",
+		"active_total": "{n} نشطة اليوم",
+		"no_last_post": "لا مشاركات بعد",
+		"col_thread": "الموضوع",
+		"started_by": "بدأه"
+	},
+	"shell": {
+		"index": "الفهرس",
+		"breadcrumb": "مسار التنقل",
+		"more_forums": "منتديات أخرى"
+	}
+}

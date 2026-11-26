@@ -1,0 +1,5 @@
+{
+	"is_active": true,
+	"type": "api",
+	"workers": 3
+}

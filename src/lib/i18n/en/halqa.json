@@ -1,0 +1,37 @@
+{
+	"shell": {
+		"conversations": "Conversations",
+		"categories": "Categories",
+		"all_categories": "All categories",
+		"lists": "Lists",
+		"search": "Search conversations",
+		"tabs": "Conversation lists",
+		"all": "All",
+		"pick": "Pick a conversation",
+		"pick_hint": "Open a thread from the list to read it here."
+	},
+	"lists": {
+		"who": "{name}:",
+		"deleted_reply": "reply deleted",
+		"deleted_post": "post deleted",
+		"ignored_reply": "A reply from someone you ignore",
+		"in_category": "in {name}",
+		"now": "now",
+		"new_count": "{count, plural, one {{n} new} other {{n} new}}",
+		"today_count": "{count, plural, one {{n} today} other {{n} today}}",
+		"fresh": "New",
+		"subcategories": "Sub-categories"
+	},
+	"thread": {
+		"replies": "{count, plural, one {{n} reply} other {{n} replies}}",
+		"people": "{count, plural, one {{n} person} other {{n} people}}",
+		"more": "More",
+		"asked": "{name} asked:",
+		"wrote": "{name} wrote:",
+		"read_question": "Read the question",
+		"read_post": "Read the opening post",
+		"to_answer": "go to the accepted answer",
+		"new_divider": "New since your last visit",
+		"no_replies": "No replies yet. Start the conversation below."
+	}
+}

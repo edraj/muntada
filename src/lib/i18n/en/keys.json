@@ -1,0 +1,14 @@
+{
+	"title": "Keyboard shortcuts",
+	"description": "Shortcuts work when you are not typing in a field.",
+	"next": "Next item",
+	"prev": "Previous item",
+	"open": "Open the selected item",
+	"back": "Close or go back",
+	"reply": "Reply",
+	"quote": "Quote the selected post",
+	"new": "New thread",
+	"follow": "Follow or unfollow",
+	"search": "Search",
+	"help": "Show or hide this list"
+}

@@ -1,0 +1,18 @@
+{
+	"title": "What you missed",
+	"menu": "What you missed",
+	"last_visit": "Your last visit was {when}.",
+	"capped": "Your last visit was more than {days} days ago: this shows the last {days} days.",
+	"followed_title": "New in what you follow",
+	"followed_empty": "No new threads in the categories and tags you follow.",
+	"followed_none": "You don’t follow a category or a tag. Follow one from its page to see its new threads here.",
+	"popular_title": "Popular since your visit",
+	"popular_empty": "No new threads since your last visit.",
+	"first_title": "Nothing to show yet",
+	"first_hint": "This page shows what’s new since your last visit. Come back on your next one.",
+	"started_by": "by",
+	"load_failed": "What you missed could not be loaded.",
+	"banner": "Since your last visit: {count, plural, one {{n} new thread} other {{n} new threads}} in what you follow",
+	"banner_link": "See what you missed",
+	"banner_dismiss": "Hide until your next visit"
+}

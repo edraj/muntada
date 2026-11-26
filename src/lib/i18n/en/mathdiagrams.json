@@ -1,0 +1,12 @@
+{
+	"math_failed": "Couldn't draw this formula.",
+	"diagram_failed": "Couldn't draw this diagram.",
+	"editor_menu": "Formula or diagram",
+	"editor_formula": "Formula",
+	"editor_diagram": "Diagram",
+	"editor_diagram_start": "Start",
+	"editor_diagram_end": "End",
+	"help_inline": "Formula in a sentence",
+	"help_display": "Formula on its own line",
+	"help_diagram": "Diagram (Mermaid)"
+}

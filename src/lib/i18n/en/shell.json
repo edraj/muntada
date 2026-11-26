@@ -1,0 +1,17 @@
+{
+	"nav": "Forum",
+	"tabs": "Quick links",
+	"list_latest": "Latest",
+	"list_following": "Following",
+	"list_saved": "Saved",
+	"list_top": "Top this week",
+	"categories": "Categories",
+	"all_categories": "All categories",
+	"unread_count": "{count, plural, other {{n} unread}}",
+	"expand": "Show the full menu",
+	"collapse": "Hide the full menu",
+	"you": "You",
+	"notifications": "Notifications",
+	"switch_list": "Choose a list or category",
+	"lists": "Lists"
+}

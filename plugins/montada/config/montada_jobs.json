@@ -1,0 +1,15 @@
+{
+	"is_active": true,
+	"type": "hook",
+	"listen_time": "after",
+	"ordinal": 300,
+	"concurrent": true,
+	"workers": 1,
+	"capabilities": [],
+	"filters": {
+		"subpaths": { "{{space}}": ["c", "scheduled", "standing", "categories"] },
+		"resource_types": ["content", "reaction"],
+		"schema_shortnames": [],
+		"actions": ["create", "update", "delete", "move"]
+	}
+}

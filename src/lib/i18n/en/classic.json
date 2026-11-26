@@ -1,0 +1,44 @@
+{
+	"thread": {
+		"page_of": "Page {page} of {count}",
+		"pages": "Pages",
+		"next_page": "Next page",
+		"prev_page": "Previous page",
+		"question": "Question",
+		"accepted_by": "Accepted answer · chosen by {name}",
+		"solved_bar": "{name}'s answer, post #{n}, was accepted.",
+		"jump_to_answer": "Jump to the answer",
+		"joined": "Joined",
+		"posts": "Posts",
+		"quick_reply": "Quick reply",
+		"full_editor": "Full editor",
+		"post_n": "Post {n}"
+	},
+	"lists": {
+		"col_forum": "Forum",
+		"col_threads": "Threads",
+		"col_last_post": "Last post",
+		"read_only": "Read only",
+		"replies_only": "Replies only",
+		"subforums": "Sub-forums",
+		"legend_new": "New posts",
+		"legend_none": "No new posts",
+		"legend_read_only": "Read only",
+		"legend_replies_only": "Replies only",
+		"forum_numbers": "Forum numbers",
+		"section_collapse": "Collapse {name}",
+		"section_expand": "Expand {name}",
+		"forums_count": "{count, plural, one {{n} forum} other {{n} forums}}",
+		"threads_total": "{count, plural, one {{n} thread} other {{n} threads}}",
+		"replies_total": "{count, plural, one {{n} reply} other {{n} replies}}",
+		"active_total": "{n} active today",
+		"no_last_post": "No posts yet",
+		"col_thread": "Thread",
+		"started_by": "Started by"
+	},
+	"shell": {
+		"index": "Index",
+		"breadcrumb": "Breadcrumb",
+		"more_forums": "More forums"
+	}
+}

@@ -1,0 +1,19 @@
+{
+	"nav": "Members",
+	"title": "Members",
+	"signed_out": "Sign in to see the members",
+	"signed_out_hint": "The members list is for signed-in members only.",
+	"search_label": "Find a member",
+	"search_placeholder": "Name or username",
+	"sort_label": "Sort by",
+	"sort_newest": "Newest joined",
+	"sort_oldest": "Oldest joined",
+	"sort_name": "Name (A–Z)",
+	"load_failed": "Couldn’t load the members",
+	"empty": "No members yet",
+	"no_match": "No member has that name",
+	"no_match_hint": "Try another part of the name or the username.",
+	"count": "{count, plural, =0 {No members} one {1 member} other {{n} members}}",
+	"joined": "Joined {date}",
+	"posts": "{count, plural, =0 {No posts} one {1 post} other {{n} posts}}"
+}

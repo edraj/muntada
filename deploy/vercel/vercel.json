@@ -1,0 +1,9 @@
+{
+	"buildCommand": "npm run build",
+	"outputDirectory": "build",
+	"rewrites": [
+		{ "source": "/_app/(.*)", "destination": "/_app/$1" },
+		{ "source": "/config.json", "destination": "/config.json" },
+		{ "source": "/(.*)", "destination": "/api/seo?path=/$1" }
+	]
+}

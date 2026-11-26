@@ -1,0 +1,8 @@
+{
+	"picture": "Picture",
+	"viewer": "Picture viewer",
+	"position": "Picture {n} of {total}",
+	"previous": "Previous picture",
+	"next": "Next picture",
+	"original": "Open original"
+}

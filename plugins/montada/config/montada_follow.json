@@ -1,0 +1,17 @@
+{
+	"is_active": true,
+	"type": "hook",
+	"listen_time": "after",
+	"ordinal": 200,
+	"concurrent": true,
+	"workers": 1,
+	"allow_impersonation": true,
+	"bot": "{{notifier}}",
+	"capabilities": ["load_entry", "save_entry"],
+	"filters": {
+		"subpaths": { "{{space}}": ["c"] },
+		"resource_types": ["content"],
+		"schema_shortnames": [],
+		"actions": ["create", "move"]
+	}
+}

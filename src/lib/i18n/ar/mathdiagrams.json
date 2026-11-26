@@ -1,0 +1,12 @@
+{
+	"math_failed": "تعذّر رسم هذه الصيغة.",
+	"diagram_failed": "تعذّر رسم هذا المخطط.",
+	"editor_menu": "صيغة أو مخطط",
+	"editor_formula": "صيغة رياضية",
+	"editor_diagram": "مخطط",
+	"editor_diagram_start": "البداية",
+	"editor_diagram_end": "النهاية",
+	"help_inline": "صيغة داخل الجملة",
+	"help_display": "صيغة في سطر مستقل",
+	"help_diagram": "مخطط (Mermaid)"
+}

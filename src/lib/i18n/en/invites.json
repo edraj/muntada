@@ -1,0 +1,11 @@
+{
+	"install_step": "Invite links",
+	"checking": "Checking your invite link…",
+	"with_invite": "You’re signing up with an invite link.",
+	"invalid": "This invite link isn’t valid. Check that you have the whole link, or ask an administrator for a new one.",
+	"expired": "This invite link has expired. Ask an administrator for a new one.",
+	"used_up": "This invite link has been used as many times as it allows. Ask an administrator for a new one.",
+	"revoked": "An administrator has withdrawn this invite link. Ask an administrator for a new one.",
+	"check_failed": "Your invite link couldn’t be checked. Check your connection and try again.",
+	"locked_at_signup": "Your account was created, but it is locked: the sign-up didn’t meet this forum’s rules (sign-up is closed, or the invite link isn’t valid). Ask an administrator to activate it. Your email address stays with this account."
+}

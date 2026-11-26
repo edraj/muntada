@@ -1,0 +1,10 @@
+# Cloudflare Pages Functions configuration for Montada SEO
+name = "montada"
+pages_build_output_dir = "build"
+compatibility_date = "2026-01-01"
+
+[vars]
+PUBLIC_URL = "https://forum.example.com"
+DMART_URL = "https://api.forum.example.com"
+PUBLIC_DMART_URL = "https://api.forum.example.com"
+SPACE = "montada"

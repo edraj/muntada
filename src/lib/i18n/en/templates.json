@@ -1,0 +1,11 @@
+{
+	"install_step": "Post templates",
+	"field": "Starting text for new threads",
+	"field_hint": "Markdown. The new-thread form starts with it when this category is picked; members can change it or clear it. Leave it empty for none.",
+	"count": "{n} / {max}",
+	"needs_update": "Starting text for new threads needs the forum to be updated by a dmart server administrator.",
+	"err_too_long": "The starting text for new threads can be {max} characters at most.",
+	"from": "Starting text from {category}",
+	"clear": "Clear",
+	"clear_label": "Clear the starting text"
+}

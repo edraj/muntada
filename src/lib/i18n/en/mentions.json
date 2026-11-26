@@ -1,0 +1,6 @@
+{
+	"loading": "Loading the profile",
+	"not_found": "Profile not found",
+	"failed": "Couldn't load this profile",
+	"member_since": "Member since {date}"
+}

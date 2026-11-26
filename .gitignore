@@ -1,0 +1,38 @@
+node_modules/
+.svelte-kit/
+build/
+dist/
+.env
+.env.*
+!.env.example
+# local dev backend secrets and logs
+dev/dmart.env
+dev/*.env
+dev/.secrets
+# dmart 1.8+ makes its private signing and TOTP keys in keys/ beside its config.env
+dev/keys/
+dev/*.log
+dev/dmart.pid
+dev/*.pid
+test-results/
+playwright-report/
+.superpowers/
+node_modules
+.output
+.vercel
+.netlify
+.wrangler
+/.svelte-kit
+/build
+.DS_Store
+Thumbs.db
+!.env.test
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+test-results
+.worktrees/
+dev/dmart-e2e.env
+dev/*.pid
+# internal planning docs and local Claude tool config, kept out of the repository
+docs/superpowers/
+.claude/

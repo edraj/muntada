@@ -1,0 +1,336 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+	--radius: 0.625rem;
+	--background: oklch(1 0 0);
+	--foreground: oklch(0.141 0.005 285.823);
+	--card: oklch(1 0 0);
+	--card-foreground: oklch(0.141 0.005 285.823);
+	--popover: oklch(1 0 0);
+	--popover-foreground: oklch(0.141 0.005 285.823);
+	--primary: oklch(0.21 0.006 285.885);
+	--primary-foreground: oklch(0.985 0 0);
+	--secondary: oklch(0.967 0.001 286.375);
+	--secondary-foreground: oklch(0.21 0.006 285.885);
+	--muted: oklch(0.967 0.001 286.375);
+	--muted-foreground: oklch(0.552 0.016 285.938);
+	--accent: oklch(0.967 0.001 286.375);
+	--accent-foreground: oklch(0.21 0.006 285.885);
+	--destructive: oklch(0.577 0.245 27.325);
+	--border: oklch(0.92 0.004 286.32);
+	--input: oklch(0.92 0.004 286.32);
+	--ring: oklch(0.705 0.015 286.067);
+	--highlight: #ffe873;
+	--highlight-foreground: #16181d;
+	--success: #126b3e;
+}
+
+.dark {
+	--background: oklch(0.141 0.005 285.823);
+	--foreground: oklch(0.985 0 0);
+	--card: oklch(0.21 0.006 285.885);
+	--card-foreground: oklch(0.985 0 0);
+	--popover: oklch(0.21 0.006 285.885);
+	--popover-foreground: oklch(0.985 0 0);
+	--primary: oklch(0.92 0.004 286.32);
+	--primary-foreground: oklch(0.21 0.006 285.885);
+	--secondary: oklch(0.274 0.006 286.033);
+	--secondary-foreground: oklch(0.985 0 0);
+	--muted: oklch(0.274 0.006 286.033);
+	--muted-foreground: oklch(0.705 0.015 286.067);
+	--accent: oklch(0.274 0.006 286.033);
+	--accent-foreground: oklch(0.985 0 0);
+	--destructive: oklch(0.704 0.191 22.216);
+	--border: oklch(1 0 0 / 10%);
+	--input: oklch(1 0 0 / 15%);
+	--ring: oklch(0.552 0.016 285.938);
+	--highlight: #5c4d0a;
+	--highlight-foreground: #fff3b0;
+	--success: #4ade80;
+}
+
+@theme inline {
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--color-card: var(--card);
+	--color-card-foreground: var(--card-foreground);
+	--color-popover: var(--popover);
+	--color-popover-foreground: var(--popover-foreground);
+	--color-primary: var(--primary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-secondary: var(--secondary);
+	--color-secondary-foreground: var(--secondary-foreground);
+	--color-muted: var(--muted);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-accent: var(--accent);
+	--color-accent-foreground: var(--accent-foreground);
+	--color-destructive: var(--destructive);
+	--color-border: var(--border);
+	--color-input: var(--input);
+	--color-ring: var(--ring);
+	--color-highlight: var(--highlight);
+	--color-highlight-foreground: var(--highlight-foreground);
+	--color-success: var(--success);
+	--font-read: var(--font-read);
+	--radius-sm: calc(var(--radius) - 4px);
+	--radius-md: calc(var(--radius) - 2px);
+	--radius-lg: var(--radius);
+	--radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+	* {
+		@apply border-border outline-ring/50;
+	}
+	body {
+		@apply bg-background text-foreground;
+	}
+	/* A native select's open list takes its rows' colours from the options. Left unset, the rows
+	   showed the select's see-through dark fill over white (light grey) with the light text. */
+	select option,
+	select optgroup {
+		@apply bg-popover text-popover-foreground;
+	}
+}
+
+/* Spoilers in rendered posts and bios (markdown.ts prepares them, spoilers.ts reveals them):
+   covered by a muted-foreground fill, the content kept in place but hidden (a link or mention in
+   it can't be focused or clicked yet); once revealed, tinted like inline code. */
+span[data-spoiler] {
+	border-radius: calc(var(--radius) - 4px);
+	padding-inline: 0.15em;
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+}
+span[data-spoiler]:not([data-revealed]) {
+	cursor: pointer;
+	background: var(--muted-foreground);
+	color: transparent;
+	user-select: none;
+}
+span[data-spoiler]:not([data-revealed]) * {
+	visibility: hidden;
+}
+span[data-spoiler]:not([data-revealed]):hover {
+	background: color-mix(in oklab, var(--muted-foreground) 80%, var(--foreground));
+}
+span[data-spoiler]:focus-visible {
+	outline: 2px solid var(--ring);
+	outline-offset: 1px;
+}
+span[data-spoiler][data-revealed] {
+	background: var(--muted);
+}
+
+/* Math and diagrams in rendered posts and bios (markdown.ts writes the placeholders, rich/draw.ts
+   draws them; KaTeX's own stylesheet comes with its code). Display math scrolls sideways when it
+   is wider than the post. Each piece of a formula is clipped to its own box (a little over): a
+   formula can't move text over the rest of the page (`\smash`, `\llap`, negative kerns). */
+div[data-math],
+span[data-math='display'] {
+	display: block;
+	max-width: 100%;
+	overflow-x: auto;
+	overflow-y: hidden;
+}
+span[data-math='display'] {
+	margin-block: 0.5em;
+}
+[data-math] .katex-display {
+	margin: 0;
+}
+[data-math] .katex .katex-base {
+	clip-path: inset(-0.3em);
+}
+/* A drawn diagram: rich/draw.ts puts it in a shadow root on [data-diagram-view], in its placeholder.
+   Its CSS is partly the post author's, and a `:host` rule in it would style that box on the page
+   (rich/svg.ts keeps only the rules scoped to the drawing). Held in place from here as well: these
+   win over the drawing's own `:host` rules, but not over one marked !important (in the cascade, an
+   important rule from inside a shadow root beats the page's), so the placeholder, which no rule in
+   the drawing reaches, also contains it: whatever in it is fixed or raised is placed, stacked and
+   painted inside the placeholder's box. */
+div[data-diagram] {
+	contain: paint;
+}
+[data-diagram-view] {
+	position: static !important;
+	inset: auto !important;
+	z-index: auto !important;
+	transform: none !important;
+	contain: paint;
+	overflow: auto;
+}
+/* what couldn't be drawn: its source, and this note under it */
+p[data-rich-note] {
+	margin-block: 0.35em 0;
+	color: var(--muted-foreground);
+	font-size: 0.8em;
+}
+span[data-math][data-failed] > code {
+	text-decoration: underline dotted var(--destructive);
+}
+
+/* While the announcement bar shows (AnnouncementBar), the page under it fills the rest of the
+   window, not a whole window more, so a short page does not scroll. */
+[data-announcement-bar] ~ .min-h-dvh {
+	min-height: calc(100dvh - var(--announce-h, 0px));
+}
+/* the sign-in pages' column and their brand panel, which fill the window from 768px up */
+@media (width >= 48rem) {
+	[data-announcement-bar] ~ * .md\:min-h-dvh {
+		min-height: calc(100dvh - var(--announce-h, 0px));
+	}
+	[data-announcement-bar] ~ * .md\:h-dvh {
+		height: calc(100dvh - var(--announce-h, 0px));
+	}
+}
+
+/* Video cards in rendered posts and bios (embeds.ts makes and plays them): a 16:9 box with the
+   provider's name and a Play button, the link under it; the player fills the box once played. */
+[data-video-embed] {
+	margin-block: 0.7em;
+	max-width: 40rem;
+}
+[data-video-frame] {
+	position: relative;
+	display: grid;
+	place-items: center;
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+	border: 1px solid var(--border);
+	border-radius: calc(var(--radius) - 2px);
+	background: var(--muted);
+}
+[data-video-frame][data-playing] {
+	border-color: transparent;
+	background: #000;
+}
+[data-video-frame] > iframe {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+}
+[data-video-provider] {
+	position: absolute;
+	inset-block-start: 0.6em;
+	inset-inline-start: 0.8em;
+	font-family: var(--font-sans, inherit);
+	font-size: 0.8em;
+	font-weight: 600;
+	color: var(--muted-foreground);
+}
+[data-video-play] {
+	display: grid;
+	place-items: center;
+	width: 4rem;
+	height: 4rem;
+	border-radius: 9999px;
+	background: var(--primary);
+	color: var(--primary-foreground);
+	cursor: pointer;
+	transition: transform 0.15s;
+}
+[data-video-play]:hover {
+	transform: scale(1.06);
+}
+[data-video-play]:focus-visible {
+	outline: 3px solid var(--ring);
+	outline-offset: 3px;
+}
+[data-video-play] > svg {
+	width: 1.75rem;
+	height: 1.75rem;
+	margin-inline-start: 0.2rem;
+}
+/* the triangle points right, the way the video plays, whatever the page's direction */
+[dir='rtl'] [data-video-play] > svg {
+	margin-inline-start: 0;
+	margin-inline-end: 0.2rem;
+}
+[data-video-embed] > a {
+	display: block;
+	margin-top: 0.35em;
+	font-size: 0.8em;
+	overflow-wrap: anywhere;
+	color: var(--muted-foreground);
+}
+
+/* Code colours: highlight.js token classes (src/lib/highlight, only ever on sanitized code), from
+   theme tokens readable on the code block's muted fill, so the theme editor sets them in light and
+   dark alike. */
+.hljs-comment,
+.hljs-quote,
+.hljs-meta,
+.hljs-tag {
+	color: var(--muted-foreground);
+}
+.hljs-comment,
+.hljs-quote {
+	font-style: italic;
+}
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-doctag,
+.hljs-section,
+.hljs-name,
+.hljs-meta .hljs-keyword {
+	color: var(--primary);
+	font-weight: 600;
+}
+.hljs-built_in,
+.hljs-type,
+.hljs-attr,
+.hljs-attribute,
+.hljs-property,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-selector-attr,
+.hljs-selector-pseudo {
+	color: var(--primary);
+}
+.hljs-title {
+	color: var(--foreground);
+	font-weight: 600;
+}
+.hljs-string,
+.hljs-regexp,
+.hljs-char,
+.hljs-template-tag,
+.hljs-meta .hljs-string {
+	color: var(--success);
+}
+.hljs-number,
+.hljs-literal,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-link {
+	color: var(--destructive);
+}
+.hljs-addition {
+	background: color-mix(in oklab, var(--success) 14%, transparent);
+	color: var(--success);
+}
+.hljs-deletion {
+	background: color-mix(in oklab, var(--destructive) 14%, transparent);
+	color: var(--destructive);
+}
+.hljs-emphasis {
+	font-style: italic;
+}
+.hljs-strong {
+	font-weight: 600;
+}
+
+/* A reaction kind's color (model/reactionColors.ts): reactionColorStyle sets both shades inline,
+   this picks the one for the current theme as --reaction (icons, your own reaction's chip). */
+.reaction-color {
+	--reaction: var(--reaction-light);
+}
+.dark .reaction-color {
+	--reaction: var(--reaction-dark);
+}

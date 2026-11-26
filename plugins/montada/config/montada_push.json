@@ -1,0 +1,16 @@
+{
+	"is_active": true,
+	"type": "hook",
+	"listen_time": "after",
+	"ordinal": 210,
+	"concurrent": true,
+	"at_most_once": true,
+	"workers": 2,
+	"capabilities": ["load_entry", "save_entry"],
+	"filters": {
+		"subpaths": { "{{space}}": ["notifications"] },
+		"resource_types": ["content"],
+		"schema_shortnames": ["notification"],
+		"actions": ["create"]
+	}
+}

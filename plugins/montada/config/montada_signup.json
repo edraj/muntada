@@ -1,0 +1,17 @@
+{
+	"is_active": true,
+	"type": "hook",
+	"listen_time": "after",
+	"ordinal": 200,
+	"concurrent": false,
+	"at_most_once": true,
+	"workers": 1,
+	"bot": "{{notifier}}",
+	"capabilities": ["load_entry", "load_user", "update_user"],
+	"filters": {
+		"subpaths": { "management": ["users"] },
+		"resource_types": ["user"],
+		"schema_shortnames": [],
+		"actions": ["create"]
+	}
+}

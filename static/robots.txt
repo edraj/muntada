@@ -1,0 +1,18 @@
+# The fallback robots.txt. Where the SEO generator runs (scripts/seo), nginx serves the one it
+# writes instead, with the sitemap (README: Search engines).
+User-agent: *
+Disallow: /admin
+Disallow: /setup
+Disallow: /login
+Disallow: /register
+Disallow: /reset
+Disallow: /saved
+Disallow: /notifications
+Disallow: /following
+Disallow: /new
+Disallow: /search
+Disallow: /members
+Disallow: /drafts
+Disallow: /missed
+Disallow: /scheduled
+Allow: /

@@ -1,0 +1,33 @@
+{
+	"shell": {
+		"lists": "Lists",
+		"categories": "Categories",
+		"all_categories": "All categories",
+		"about": "About this forum",
+		"about_category": "About this category",
+		"threads": "Threads",
+		"active_today": "Active today",
+		"none_active": "Nothing new today"
+	},
+	"lists": {
+		"start_thread": "Start a thread",
+		"order": "Order",
+		"subcategories": "Sub-categories",
+		"answer_by": "{name}'s accepted answer",
+		"poll_meta": "{votes} · {state}",
+		"poll_open": "Open"
+	},
+	"thread": {
+		"accepted_by": "Accepted answer · chosen by {name}",
+		"new_jump": "{count, plural, one {{n} new, jump to it} other {{n} new, jump to the first}}",
+		"new_divider": "New since your last visit",
+		"side": "About this thread",
+		"in_thread": "In this thread",
+		"people": "{count, plural, one {{n} person has posted} other {{n} people have posted}}",
+		"posters": "Who has posted",
+		"more_people": "{count, plural, one {and {n} more person} other {and {n} more people}}",
+		"last_reply": "Last reply {when}",
+		"more_in": "More in {name}",
+		"none_more": "No other threads here yet"
+	}
+}

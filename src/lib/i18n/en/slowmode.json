@@ -1,0 +1,19 @@
+{
+	"install_step": "Slow mode",
+	"chip": "Slow mode · {value}",
+	"chip_title": "Each member may post here once every {value}. Staff aren’t limited.",
+	"seconds": "{n} s",
+	"minutes": "{n} min",
+	"hours": "{n} h",
+	"off": "Off",
+	"field": "Slow mode",
+	"field_hint": "Each member may post once per this interval in this category, new threads and replies alike. Staff aren’t limited.",
+	"needs_plugin": "Needs the montada_guard server plugin (version 1.1 or later), which isn’t running here: until it runs, nobody is limited.",
+	"needs_update": "Slow mode needs the forum to be updated by a dmart server administrator.",
+	"wait": "You can post again in {time}",
+	"refused": "Slow mode is on here",
+	"menu": "Slow mode",
+	"menu_category": "As its category",
+	"set_done": "Slow mode set for this thread",
+	"cleared_done": "This thread follows its category’s slow mode again"
+}

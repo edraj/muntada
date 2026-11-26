@@ -1,0 +1,37 @@
+{
+	"shell": {
+		"conversations": "المحادثات",
+		"categories": "الأقسام",
+		"all_categories": "كل الأقسام",
+		"lists": "القوائم",
+		"search": "ابحث في المحادثات",
+		"tabs": "قوائم المحادثات",
+		"all": "الكل",
+		"pick": "اختر محادثة",
+		"pick_hint": "افتح موضوعًا من القائمة لتقرأه هنا."
+	},
+	"lists": {
+		"who": "{name}:",
+		"deleted_reply": "رد محذوف",
+		"deleted_post": "مشاركة محذوفة",
+		"ignored_reply": "رد من شخص تتجاهله",
+		"in_category": "في {name}",
+		"now": "الآن",
+		"new_count": "{count, plural, one {{n} جديد} two {{n} جديدان} few {{n} جديدة} many {{n} جديدًا} other {{n} جديد}}",
+		"today_count": "{count, plural, one {{n} اليوم} two {{n} اليوم} few {{n} اليوم} many {{n} اليوم} other {{n} اليوم}}",
+		"fresh": "جديد",
+		"subcategories": "الأقسام الفرعية"
+	},
+	"thread": {
+		"replies": "{count, plural, zero {{n} رد} one {رد واحد} two {ردّان} few {{n} ردود} many {{n} ردًا} other {{n} رد}}",
+		"people": "{count, plural, zero {{n} شخص} one {شخص واحد} two {شخصان} few {{n} أشخاص} many {{n} شخصًا} other {{n} شخص}}",
+		"more": "المزيد",
+		"asked": "سأل {name}:",
+		"wrote": "كتب {name}:",
+		"read_question": "اقرأ السؤال",
+		"read_post": "اقرأ المشاركة الأولى",
+		"to_answer": "انتقل إلى الإجابة المقبولة",
+		"new_divider": "جديد منذ زيارتك الأخيرة",
+		"no_replies": "لا ردود بعد. ابدأ المحادثة في الأسفل."
+	}
+}

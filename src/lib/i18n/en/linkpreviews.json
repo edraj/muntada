@@ -1,0 +1,11 @@
+{
+	"install_step": "Link previews",
+	"feature_label": "Link previews",
+	"feature_hint": "A link alone on its line gets a card with the site's name, the page's title and description, and its picture. The server fetches them while the post is written and the post keeps them, so readers load nothing from the other site.",
+	"needs_update": "Link previews need the forum to be updated by a dmart server administrator.",
+	"needs_plugin": "Link previews need Montada's montada_api plugin, version 1.2 or later, running on the server.",
+	"composer_label": "Link previews",
+	"loading": "Getting a preview of {host}…",
+	"remove": "Remove the preview of {host}",
+	"busy": "Previews are paused for a minute: you asked for many at once."
+}

@@ -1,0 +1,11 @@
+{
+	"action": "Translate",
+	"action_hint": "Translate this post with your browser's own translator",
+	"from_ar": "Translated from Arabic by your browser",
+	"from_en": "Translated from English by your browser",
+	"show_original": "Show original",
+	"downloading": "Downloading the language model…",
+	"downloading_percent": "Downloading the language model… {percent}%",
+	"translating": "Translating…",
+	"failed": "Your browser couldn't translate this post."
+}

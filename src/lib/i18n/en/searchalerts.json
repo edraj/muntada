@@ -1,0 +1,23 @@
+{
+	"install_step": "Search alerts",
+	"alert_me": "Alert me about new matches",
+	"alert_me_hint": "Get a notification for every new thread that matches this search",
+	"alert_on": "Alerts on",
+	"alert_on_hint": "You get a notification for every new thread that matches this search. Select to stop.",
+	"saved": "You’ll be alerted about new threads matching {query}",
+	"saved_hint": "Your search alerts are listed on the Following page.",
+	"removed": "No more alerts for {query}",
+	"failed": "The search alert could not be changed",
+	"limit": "You have {n} search alerts, the most you can have. Remove one on the Following page.",
+	"too_long": "Only a search of up to {n} characters can alert you.",
+	"panel_title": "Search alerts",
+	"panel_hint": "Each new thread matching one of these searches sends you a notification.",
+	"panel_empty": "You have no search alerts. On the search page, use “Alert me about new matches”.",
+	"in_category": "in {name}",
+	"open_search": "Search again for {query}",
+	"remove": "Remove",
+	"remove_named": "Remove the alert for {query}",
+	"needs_update": "Search alerts need the forum to be updated by a dmart server administrator.",
+	"needs_update_link": "Update forum",
+	"notif_follow_search": "started a thread matching ‘{query}’"
+}

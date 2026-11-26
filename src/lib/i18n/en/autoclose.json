@@ -1,0 +1,12 @@
+{
+	"install_step": "Auto-close",
+	"field": "Close threads after this long without new posts",
+	"off": "Never",
+	"days": "{count, plural, one {{n} day} other {{n} days}}",
+	"field_hint": "A thread is closed for replies once nothing new was posted in it for this long: no reply, and no change to the thread itself. Pinned threads and events that aren’t over yet stay open. Moderators can reopen a closed thread, which then gets the same time again.",
+	"needs_update": "Closing threads automatically needs the forum to be updated by a dmart server administrator.",
+	"needs_plugin": "This needs Montada’s montada_jobs plugin on the server, and it isn’t running: no thread is closed until it runs.",
+	"err_days": "Pick from the list how long threads stay open without new posts.",
+	"banner": "This thread was closed automatically after {count, plural, one {{n} day} other {{n} days}} without new posts. New replies are closed.",
+	"modlog_detail": "Closed automatically after {count, plural, one {{n} day} other {{n} days}} without new posts"
+}

@@ -1,0 +1,18 @@
+{
+	"is_active": true,
+	"type": "hook",
+	"listen_time": "after",
+	"ordinal": 220,
+	"concurrent": true,
+	"workers": 1,
+	"at_most_once": true,
+	"bot": "{{notifier}}",
+	"capabilities": ["load_entry", "save_entry"],
+	"env": ["SEO_INVALIDATE_URL", "SEO_INVALIDATE_SECRET", "SEO_INDEXNOW_URL"],
+	"filters": {
+		"subpaths": { "{{space}}": ["c", "settings"] },
+		"resource_types": ["content"],
+		"schema_shortnames": [],
+		"actions": ["create", "update", "move", "delete"]
+	}
+}

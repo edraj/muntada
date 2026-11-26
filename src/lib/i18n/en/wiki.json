@@ -1,0 +1,19 @@
+{
+	"install_step": "Wiki posts",
+	"badge": "Wiki",
+	"badge_hint": "A wiki: members who may reply here can edit its text",
+	"make": "Make it a wiki",
+	"unmake": "Stop the wiki",
+	"made": "It’s a wiki now: members who may reply here can edit its text",
+	"unmade": "It’s no longer a wiki",
+	"toggle_failed": "Couldn’t change the wiki",
+	"needs_update": "Wiki posts need the forum updated by a dmart server administrator.",
+	"edit": "Edit the wiki",
+	"edit_hint": "You change the text only. The edit history shows your edit under your name.",
+	"edit_saved": "Your edit is saved",
+	"edit_failed": "Couldn’t save your edit",
+	"history_by": "by",
+	"history_wiki": "Wiki edit",
+	"history_loading": "Loading the wiki edits…",
+	"history_failed": "Couldn’t load the wiki edits: some versions or names may be missing."
+}

@@ -1,0 +1,15 @@
+# Netlify Edge Functions configuration for Montada SEO
+[build]
+  command = "npm run build"
+  publish = "build"
+
+[build.environment]
+  PUBLIC_URL = "https://forum.example.com"
+  DMART_URL = "https://api.forum.example.com"
+  PUBLIC_DMART_URL = "https://api.forum.example.com"
+  SPACE = "montada"
+
+[[edge_functions]]
+  path = "/*"
+  function = "seo"
+  excludedPath = ["/_app/*", "/favicon*", "/config.json"]

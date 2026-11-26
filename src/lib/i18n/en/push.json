@@ -1,0 +1,16 @@
+{
+	"install_step": "Phone notifications",
+	"title": "Notifications on this device",
+	"description": "Your alerts show up on this phone or computer, even when the forum is closed.",
+	"switch_label": "Notifications on this device",
+	"on": "On for this device",
+	"blocked": "Your browser blocks notifications from this site. Allow them in the site's settings, then turn this on.",
+	"denied": "Your browser didn't allow notifications, so they stay off.",
+	"turned_on": "Notifications are on for this device",
+	"turned_off": "Notifications are off for this device",
+	"failed_on": "Could not turn on notifications for this device",
+	"failed_off": "Could not turn off notifications for this device",
+	"ios_hint": "On an iPhone or iPad, add the forum to your Home Screen first (Share, then Add to Home Screen), open it from there, and turn notifications on.",
+	"needs_update": "Phone notifications are set up on the server, and appear here once a dmart administrator updates the forum.",
+	"needs_update_link": "Update forum"
+}

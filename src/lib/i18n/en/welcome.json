@@ -1,0 +1,15 @@
+{
+	"title": "Getting started",
+	"intro": "A few steps to settle in.",
+	"progress": "{done} of {total} done",
+	"hide": "Hide",
+	"hide_label": "Hide the getting started steps",
+	"step_profile": "Add a picture or a bio",
+	"step_rules": "Read the forum rules",
+	"step_follow": "Follow a category or a tag",
+	"step_post": "Write your first post",
+	"step_push": "Turn on phone notifications",
+	"optional": "Optional",
+	"done": "Done",
+	"not_done": "Not done yet"
+}
