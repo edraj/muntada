@@ -1,0 +1,12 @@
+{
+	"wizard_title": "Follow alerts",
+	"wizard_on": "The montada_follow plugin is active. Follow alerts are on.",
+	"wizard_off": "Follow alerts are off. Install the montada_follow plugin next to dmart to turn them on; the plugin's README section explains how. Run this step again afterwards to re-check.",
+	"tile_label": "Follow alerts",
+	"tile_off": "off",
+	"tile_ok_never": "on",
+	"tile_ok_sent": "last sent {when}",
+	"tile_stale": "no alerts in {days} days",
+	"tile_stale_hint": "Replies came in but no follow alert was sent. Check the plugin.",
+	"wizard_unknown": "Could not read dmart's plugin list, so the follow-alert setting was left as it was. Re-enter this step to check again."
+}

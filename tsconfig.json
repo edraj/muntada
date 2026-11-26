@@ -1,0 +1,17 @@
+{
+	"extends": "./.svelte-kit/tsconfig.json",
+	"compilerOptions": {
+		"strict": true,
+		"skipLibCheck": true,
+		"allowJs": true
+	},
+	"include": [
+		"src",
+		"scripts/seo",
+		"vite.config.ts",
+		"svelte.config.js",
+		"eslint.config.js",
+		"prettier.config.js",
+		"playwright.config.ts"
+	]
+}

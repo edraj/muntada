@@ -1,0 +1,16 @@
+{
+	"tab_threads": "Threads",
+	"tab_replies": "Replies",
+	"profile_tabs": "Posts by this member",
+	"reply_hits": "Matching replies",
+	"follow_group": "{count, plural, one {{n} new reply in a thread you follow} other {{n} new replies in a thread you follow}}",
+	"not_found_title": "Page not found",
+	"not_found_hint": "This page does not exist, or you may not be allowed to see it.",
+	"error_title": "Something went wrong",
+	"error_hint": "Please try again in a moment.",
+	"back_to_latest": "Back to Latest",
+	"tag_title": "#{tag}",
+	"tag_empty": "No threads with this tag",
+	"tag_empty_hint": "No thread uses this tag yet, or you may not be allowed to see it.",
+	"tag_search_in": "Search within this tag"
+}

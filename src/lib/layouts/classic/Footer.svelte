@@ -1,0 +1,20 @@
+<!--
+  Classic's footer: the language and light/dark switches, and the forum's name. Props: none.
+-->
+<script lang="ts">
+	import Prefs from '$lib/components/shell/Prefs.svelte';
+	import { pickText } from '$lib/format';
+	import { i18n } from '$lib/i18n';
+	import { forum } from '$lib/state/forum.svelte';
+
+	const name = $derived(forum.settings ? pickText(forum.settings.name, i18n.locale) : '');
+</script>
+
+<footer class="border-t border-border bg-card">
+	<div
+		class="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm text-muted-foreground"
+	>
+		<Prefs side="top" />
+		<bdi class="font-medium">{name}</bdi>
+	</div>
+</footer>

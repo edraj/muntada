@@ -1,0 +1,12 @@
+{
+	"col_topic": "الموضوع",
+	"col_replies": "الردود",
+	"col_activity": "النشاط",
+	"pinned": "مثبّت",
+	"solved": "تم الحل",
+	"closed": "مغلق",
+	"by": "بواسطة {name}",
+	"new_replies": "{count, plural, two {{n} جديدان} few {{n} جديدة} many {{n} جديدًا} other {{n} جديد}}",
+	"unread": "غير مقروء",
+	"loading": "جارٍ تحميل المواضيع"
+}

@@ -1,0 +1,12 @@
+{
+	"col_topic": "Topic",
+	"col_replies": "Replies",
+	"col_activity": "Activity",
+	"pinned": "Pinned",
+	"solved": "Solved",
+	"closed": "Closed",
+	"by": "by {name}",
+	"new_replies": "{count, plural, other {{n} new}}",
+	"unread": "Unread",
+	"loading": "Loading threads"
+}

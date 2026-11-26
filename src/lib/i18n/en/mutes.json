@@ -1,0 +1,23 @@
+{
+	"ignore": "Ignore",
+	"stop_ignoring": "Stop ignoring",
+	"ignore_hint": "Hide their threads from your lists, fold their replies and stop their alerts",
+	"stop_ignoring_hint": "Show their threads, replies and alerts again",
+	"ignored": "You are ignoring {name}",
+	"unignored": "You stopped ignoring {name}",
+	"mute_category": "Mute",
+	"unmute_category": "Unmute",
+	"mute_category_hint": "Keep this category out of Latest and Top, and stop its alerts",
+	"unmute_category_hint": "Show this category in Latest and Top again, with its alerts",
+	"muted": "{name} is muted",
+	"unmuted": "{name} is no longer muted",
+	"save_failed": "Your change could not be saved",
+	"folded_reply": "Reply from someone you ignore",
+	"show": "Show",
+	"prefs_title": "Ignored and muted",
+	"prefs_hint": "Only you can see these lists.",
+	"ignored_members": "Ignored members",
+	"muted_categories": "Muted categories",
+	"none_ignored": "You aren’t ignoring anyone. To ignore a member, use Ignore on their profile.",
+	"none_muted": "You haven’t muted a category. To mute one, use Mute at the top of its page."
+}

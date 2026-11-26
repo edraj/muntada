@@ -1,0 +1,12 @@
+{
+	"admin_title": "Sign-in page",
+	"admin_hint": "Shown beside the sign-in, registration and password reset forms. Leave a field empty to show the forum name and tagline instead.",
+	"title": "Title",
+	"description": "Description",
+	"preview": "Preview in {lang}",
+	"background": "Background image",
+	"background_hint": "Optional. Covers the panel under a tint of the theme's ink color, so the text stays readable. PNG, JPEG, WebP, GIF or AVIF, up to 2 MB.",
+	"background_remove": "Remove",
+	"background_removing": "Removing…",
+	"background_removed": "Background image removed."
+}

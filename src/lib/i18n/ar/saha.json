@@ -1,0 +1,33 @@
+{
+	"shell": {
+		"lists": "القوائم",
+		"categories": "الفئات",
+		"all_categories": "كل الفئات",
+		"about": "عن المنتدى",
+		"about_category": "عن هذه الفئة",
+		"threads": "المواضيع",
+		"active_today": "نشط اليوم",
+		"none_active": "لا جديد اليوم"
+	},
+	"lists": {
+		"start_thread": "ابدأ موضوعًا",
+		"order": "الترتيب",
+		"subcategories": "الفئات الفرعية",
+		"answer_by": "إجابة {name} المقبولة",
+		"poll_meta": "{votes} · {state}",
+		"poll_open": "مفتوح"
+	},
+	"thread": {
+		"accepted_by": "الإجابة المقبولة · اختارها {name}",
+		"new_jump": "{count, plural, one {رد جديد واحد، انتقل إليه} two {ردّان جديدان، انتقل إلى أولهما} few {{n} ردود جديدة، انتقل إلى أولها} many {{n} ردًا جديدًا، انتقل إلى أولها} other {{n} رد جديد، انتقل إلى أولها}}",
+		"new_divider": "جديد منذ زيارتك الأخيرة",
+		"side": "عن هذا الموضوع",
+		"in_thread": "في هذا الموضوع",
+		"people": "{count, plural, one {شارك شخص واحد} two {شارك شخصان} few {شارك {n} أشخاص} many {شارك {n} شخصًا} other {شارك {n} شخص}}",
+		"posters": "من شارك",
+		"more_people": "{count, plural, one {وشخص آخر} two {وشخصان آخران} few {و{n} أشخاص آخرين} many {و{n} شخصًا آخر} other {و{n} شخص آخر}}",
+		"last_reply": "آخر رد {when}",
+		"more_in": "المزيد في {name}",
+		"none_more": "لا مواضيع أخرى هنا بعد"
+	}
+}
